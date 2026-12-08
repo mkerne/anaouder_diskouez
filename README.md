@@ -1,4 +1,4 @@
-# Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg
+# Istitlañ videoioù pe dreuzskrivañ komzoù brezhoneg
 
 MK 08/12/2026
 
