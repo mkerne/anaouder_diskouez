@@ -1,7 +1,6 @@
-# anaouder_diskouez
+# Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg
 
-Un nebeud titouroù diwar-benn Anaouder-Istitlañ  
-Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg  
+MK 08/12/2026
 
 ## Kinnig
 
@@ -21,3 +20,5 @@ Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg
 - VLC => benveg a-feson evit merañ videoioù, enrollañ videoioù diwar an urzhiater ...
 - [audacity](https://www.audacityteam.org/) => c'hoari gant fichennaouegoù aodio.
 - [commonvoice.mozilla.org](https://commonvoice.mozilla.org/br) => pep hini a c'hell magañ an IA
+
+### Skouerioù [amañ](https://filedn.eu/lib8MQKrbr0jBJeDPcm5uGj/anaouder_istitlañ/skouerioù/)
