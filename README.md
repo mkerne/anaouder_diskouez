@@ -1,15 +1,14 @@
 # anaouder_diskouez
 
-Un nebeud titouroù diwar_benn Anaouder-Istitlañ  
+Un nebeud titouroù diwar-benn Anaouder-Istitlañ  
 Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg  
-
 
 MK 02/12/2026
 
 ## Kinnig
 
 - **"Anaouder-Istitlañ"** Ur meziant frank hag open-source
-- Titouroù, tuto staliañ hag mod implij kentañ whar lec'hienn [Dizale](https://www.dizale.bzh/anaouderbr.html)
+- Titouroù, tuto staliañ ha mod implij kentañ war lec'hienn [Dizale](https://www.dizale.bzh/anaouderbr.html)
 - [Gweltaz Duval-Guennoc](https://www.abp.bzh/gweltaz-duval-guennoc-brittophone-de-l-annee-pour-son-logiciel-de-71429) - Prizioù 2025
 - Ar gevredigezh [An Drouzig](https://drouizig.org/br/) : brudañ ar brezhoneg war dachenn an niverel ha treiñ ostilhoù niverel e brezhoneg
 - [Melanie Jouitteau](https://www.ouest-france.fr/bretagne/langue-bretonne/melanie-jouitteau-un-dispach-sevenadurel-a-zo-degaset-gant-an-ia-15f14fa4-8ee3-11f0-b721-b06ecd26fbd1) - Enklaskerez e CNRS, arbennik war ar yezh hag an naouegezh artifisiel
