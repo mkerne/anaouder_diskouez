@@ -3,8 +3,6 @@
 Un nebeud titouroù diwar-benn Anaouder-Istitlañ  
 Istitlañ videoioù pe treuzskrivañ komzoù brezhoneg  
 
-MK 02/12/2026
-
 ## Kinnig
 
 - **"Anaouder-Istitlañ"** Ur meziant frank hag open-source
@@ -12,6 +10,8 @@ MK 02/12/2026
 - [Gweltaz Duval-Guennoc](https://www.abp.bzh/gweltaz-duval-guennoc-brittophone-de-l-annee-pour-son-logiciel-de-71429) - Prizioù 2025
 - Ar gevredigezh [An Drouzig](https://drouizig.org/br/) : brudañ ar brezhoneg war dachenn an niverel ha treiñ ostilhoù niverel e brezhoneg
 - [Melanie Jouitteau](https://www.ouest-france.fr/bretagne/langue-bretonne/melanie-jouitteau-un-dispach-sevenadurel-a-zo-degaset-gant-an-ia-15f14fa4-8ee3-11f0-b721-b06ecd26fbd1) - Enklaskerez e CNRS, arbennik war ar yezh hag an naouegezh artifisiel
+
+---
 
 ## Doare (version) diwezhañ war github [amañ](https://github.com/gweltou/anaouder-gui)
 
